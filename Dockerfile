@@ -1,8 +1,8 @@
 FROM eclipse-temurin:21-jre
 WORKDIR /app
-ADD https://aka.doubaocdn.com/s/txMtpExBez /app/app.jar
-RUN test "$(stat -c%s /app/app.jar)" = "49938148"
-ADD https://aka.doubaocdn.com/s/0AQVcnBBUf /app/data/csm-bank.mv.db
+ADD https://aka.doubaocdn.com/s/NyIN2ftNhn /app/app.jar
+RUN test "$(stat -c%s /app/app.jar)" = "49620652"
+ADD https://aka.doubaocdn.com/s/x1dWRH5UiA /app/data/csm-bank.mv.db
 RUN test "$(stat -c%s /app/data/csm-bank.mv.db)" = "69632"
 ENV TZ=Asia/Shanghai
 EXPOSE 8080
