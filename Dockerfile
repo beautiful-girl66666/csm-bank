@@ -1,6 +1,7 @@
 FROM eclipse-temurin:21-jre
 WORKDIR /app
-COPY app.jar /app/app.jar
+ADD https://aka.doubaocdn.com/s/wdqwtOUKYv /app/app.jar
+RUN test "$(stat -c%s /app/app.jar)" = "49397219"
 COPY csm-bank.mv.db /app/data/csm-bank.mv.db
 ENV TZ=Asia/Shanghai
 EXPOSE 8080
